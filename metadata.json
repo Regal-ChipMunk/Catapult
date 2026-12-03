@@ -1,0 +1,6 @@
+{
+  "name": "Catapult",
+  "description": "Custom NEET-PG QBank Maker with rich question authoring, timed quiz blocks, study and revision modes, and JSON/ZIP backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

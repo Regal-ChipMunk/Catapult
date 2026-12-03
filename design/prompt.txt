@@ -1,0 +1,1 @@
+Custom NEET-PG QBank Maker. You can hotlink images from the html
