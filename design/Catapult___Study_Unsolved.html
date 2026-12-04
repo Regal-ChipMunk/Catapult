@@ -1,0 +1,307 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catapult — Study Unsolved</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0c65ad08195cc502===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'success-container': '#CCFBF1',
+        'on-success-container': '#003733',
+        'light-primary': '#00288E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E40AF',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#003733',
+        'light-tertiary': '#611E00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#872D00',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FD',
+        'light-on-background': '#181C1F',
+        'light-surface': '#F7F9FD',
+        'light-surface-dim': '#D8DADE',
+        'light-surface-bright': '#F7F9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F8',
+        'light-surface-container': '#ECEEF2',
+        'light-surface-container-high': '#E6E8EC',
+        'light-surface-container-highest': '#E0E3E6',
+        'light-on-surface': '#181C1F',
+        'light-surface-variant': '#E1E1F2',
+        'light-on-surface-variant': '#444653',
+        'light-outline': '#757684',
+        'light-outline-variant': '#C4C5D5',
+        'light-inverse-surface': '#2D3134',
+        'light-inverse-on-surface': '#EFF1F5',
+        'light-inverse-primary': '#B8C4FF',
+        'dark-primary': '#B8C4FF',
+        'dark-on-primary': '#002584',
+        'dark-primary-container': '#1E40AF',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#FFB59A',
+        'dark-on-tertiary': '#5A1B00',
+        'dark-tertiary-container': '#872D00',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101417',
+        'dark-on-background': '#E0E3E6',
+        'dark-surface': '#101417',
+        'dark-surface-dim': '#101417',
+        'dark-surface-bright': '#363A3D',
+        'dark-surface-container-lowest': '#0B0F11',
+        'dark-surface-container-low': '#181C1F',
+        'dark-surface-container': '#1D2023',
+        'dark-surface-container-high': '#272A2D',
+        'dark-surface-container-highest': '#323538',
+        'dark-on-surface': '#E0E3E6',
+        'dark-surface-variant': '#444653',
+        'dark-on-surface-variant': '#C4C5D5',
+        'dark-outline': '#8E909F',
+        'dark-outline-variant': '#444653',
+        'dark-inverse-surface': '#E0E3E6',
+        'dark-inverse-on-surface': '#2D3134',
+        'dark-inverse-primary': '#3755C3',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Public Sans"', 'sans-serif'],
+        'body': ['"Public Sans"', 'sans-serif'],
+        'label': ['"Public Sans"', 'sans-serif'],
+        'mono': ['"Chivo Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>try { if (localStorage.getItem("medprep-theme") === "dark") document.documentElement.classList.add("dark"); } catch (e) {}</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Public+Sans:wght@400;500;600&amp;family=Chivo+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .rich-content ul {
+      list-style-type: disc;
+      padding-left: 1.25rem;
+    }
+    .rich-content ol {
+      list-style-type: decimal;
+      padding-left: 1.25rem;
+    }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-state-change ease-state-change">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-light-surface dark:bg-dark-surface">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-20 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <!-- COMPONENT: button-icon -->
+        <a href="../quiz-home/QuizHome.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to home" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        </a>
+
+        <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Study Unsolved</span>
+
+        <!-- COMPONENT: badge-numeric -->
+        <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-mono text-mono-sm tabular-nums shrink-0">
+          <span id="study-header-count" data-design-text-token="mono-sm">0 Unsolved</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-display text-display-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg-mobile">
+            Unsolved Question Bank
+          </h1>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Review unsolved vignettes alongside their verified answer explanations before testing yourself.
+          </p>
+        </div>
+
+        <!-- Subject Filter (Parity with Custom Quiz Generator) -->
+        <div>
+          <label for="study-subject-select" class="sr-only">Filter by subject</label>
+          <select id="study-subject-select" class="w-full rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary">
+            <option value="all">All 19 Subjects</option>
+            <option value="Anatomy">Anatomy</option>
+            <option value="Physiology">Physiology</option>
+            <option value="Biochemistry">Biochemistry</option>
+            <option value="Pathology">Pathology</option>
+            <option value="Microbiology">Microbiology</option>
+            <option value="Pharmacology">Pharmacology</option>
+            <option value="FMT">FMT</option>
+            <option value="Community Medicine">Community Medicine</option>
+            <option value="General Medicine">General Medicine</option>
+            <option value="General Surgery">General Surgery</option>
+            <option value="ObGy">ObGy</option>
+            <option value="Paediatrics">Paediatrics</option>
+            <option value="ENT">ENT</option>
+            <option value="Ophthalmology">Ophthalmology</option>
+            <option value="Orthopaedics">Orthopaedics</option>
+            <option value="Anaesthesiology">Anaesthesiology</option>
+            <option value="Radiology">Radiology</option>
+            <option value="Dermatology">Dermatology</option>
+            <option value="Psychiatry">Psychiatry</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Unsolved Q&A Pairs -->
+      <section id="study-list" aria-label="Unsolved questions and answers" class="flex flex-col gap-gutter-md"></section>
+
+      <p id="study-empty-msg" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-center py-gutter-lg" data-design-text-token="body-md">
+        No unsolved questions yet. Add or import questions to study them here.
+      </p>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      const studyList = document.getElementById("study-list");
+      const subjectSelect = document.getElementById("study-subject-select");
+      const emptyMsg = document.getElementById("study-empty-msg");
+      const headerCountEl = document.getElementById("study-header-count");
+
+      try {
+        const customRaw = localStorage.getItem("medprep-custom-questions");
+        if (customRaw) {
+          const customList = JSON.parse(customRaw);
+          if (Array.isArray(customList)) {
+            const unsolved = customList.filter(function (q) {
+              return q && q.stem && q.lastStatus !== "correct" && q.lastStatus !== "incorrect";
+            });
+            if (headerCountEl) headerCountEl.textContent = unsolved.length + " Unsolved";
+
+            unsolved.forEach(function (q, idx) {
+              const qNum = Number(q.questionNumber) || (idx + 1);
+              const numLabel = String(qNum).padStart(2, "0");
+              const article = document.createElement("article");
+              article.dataset.subject = q.topic || "Pharmacology";
+              article.className = "study-item bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-sm";
+              article.innerHTML =
+                '<div class="flex items-start justify-between gap-gutter-sm">' +
+                  '<div class="flex flex-col items-start gap-gutter-xs min-w-0">' +
+                    '<span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">' + numLabel + ' · ' + (q.topic || "Pharmacology") + '</span>' +
+                    '<div class="flex flex-wrap items-center gap-gutter-xs">' +
+                      '<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm">' + (q.difficulty || "NEET-PG Level") + '</span>' +
+                      '<span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm">' + (q.qtype || "Clinical") + '</span>' +
+                    '</div>' +
+                  '</div>' +
+                  '<span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-variant dark:bg-dark-surface-variant text-light-primary dark:text-dark-primary shrink-0"><span class="font-label text-label-sm">Unsolved</span></span>' +
+                '</div>' +
+                '<div class="rich-content font-body text-body-lg text-light-on-surface dark:text-dark-on-surface text-pretty">' + q.stem + '</div>' +
+                (q.questionImage ? '<div class="rounded-md overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant"><img src="' + q.questionImage + '" alt="Question attachment" class="w-full max-h-56 object-cover"></div>' : '') +
+                '<div class="rounded-sm bg-light-surface-container-low dark:bg-dark-surface-container p-gutter-md flex flex-col gap-gutter-xs">' +
+                  '<span class="font-label text-label-sm text-light-primary dark:text-dark-primary">Answer Explanation</span>' +
+                  '<div class="rich-content font-body text-body-md text-light-on-surface dark:text-dark-on-surface text-pretty">' + (q.rationaleBody || "") + '</div>' +
+                  (q.explanationImage ? '<div class="rounded-md overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant mt-gutter-xs"><img src="' + q.explanationImage + '" alt="Explanation attachment" class="w-full max-h-56 object-cover"></div>' : '') +
+                '</div>';
+              studyList.appendChild(article);
+            });
+          }
+        }
+      } catch (e) {}
+
+      function applySubjectFilter() {
+        const subject = subjectSelect.value;
+        let visibleCount = 0;
+        studyList.querySelectorAll(".study-item").forEach(function (item) {
+          if (subject === "all" || item.dataset.subject === subject) {
+            item.classList.remove("hidden");
+            visibleCount++;
+          } else {
+            item.classList.add("hidden");
+          }
+        });
+        if (visibleCount === 0) emptyMsg.classList.remove("hidden");
+        else emptyMsg.classList.add("hidden");
+      }
+
+      subjectSelect.addEventListener("change", applySubjectFilter);
+      applySubjectFilter();
+    })();
+  </script>
+
+
+</body></html>

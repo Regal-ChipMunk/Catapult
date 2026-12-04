@@ -1,0 +1,503 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catapult — Start Quiz</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0c65ad08195cc502===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'success-container': '#CCFBF1',
+        'on-success-container': '#003733',
+        'light-primary': '#00288E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E40AF',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#003733',
+        'light-tertiary': '#611E00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#872D00',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FD',
+        'light-on-background': '#181C1F',
+        'light-surface': '#F7F9FD',
+        'light-surface-dim': '#D8DADE',
+        'light-surface-bright': '#F7F9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F8',
+        'light-surface-container': '#ECEEF2',
+        'light-surface-container-high': '#E6E8EC',
+        'light-surface-container-highest': '#E0E3E6',
+        'light-on-surface': '#181C1F',
+        'light-surface-variant': '#E1E1F2',
+        'light-on-surface-variant': '#444653',
+        'light-outline': '#757684',
+        'light-outline-variant': '#C4C5D5',
+        'light-inverse-surface': '#2D3134',
+        'light-inverse-on-surface': '#EFF1F5',
+        'light-inverse-primary': '#B8C4FF',
+        'dark-primary': '#B8C4FF',
+        'dark-on-primary': '#002584',
+        'dark-primary-container': '#1E40AF',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#FFB59A',
+        'dark-on-tertiary': '#5A1B00',
+        'dark-tertiary-container': '#872D00',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101417',
+        'dark-on-background': '#E0E3E6',
+        'dark-surface': '#101417',
+        'dark-surface-dim': '#101417',
+        'dark-surface-bright': '#363A3D',
+        'dark-surface-container-lowest': '#0B0F11',
+        'dark-surface-container-low': '#181C1F',
+        'dark-surface-container': '#1D2023',
+        'dark-surface-container-high': '#272A2D',
+        'dark-surface-container-highest': '#323538',
+        'dark-on-surface': '#E0E3E6',
+        'dark-surface-variant': '#444653',
+        'dark-on-surface-variant': '#C4C5D5',
+        'dark-outline': '#8E909F',
+        'dark-outline-variant': '#444653',
+        'dark-inverse-surface': '#E0E3E6',
+        'dark-inverse-on-surface': '#2D3134',
+        'dark-inverse-primary': '#3755C3',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Public Sans"', 'sans-serif'],
+        'body': ['"Public Sans"', 'sans-serif'],
+        'label': ['"Public Sans"', 'sans-serif'],
+        'mono': ['"Chivo Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>try { if (localStorage.getItem("medprep-theme") === "dark") document.documentElement.classList.add("dark"); } catch (e) {}</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Public+Sans:wght@400;500;600&amp;family=Chivo+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-state-change ease-state-change">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-light-surface dark:bg-dark-surface">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-20 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <!-- COMPONENT: button-icon -->
+        <a href="../quiz-home/QuizHome.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to home" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        </a>
+
+        <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Start Quiz</span>
+
+        <!-- COMPONENT: badge-numeric -->
+        <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-mono text-mono-sm tabular-nums shrink-0">
+          <span id="header-count-badge" data-design-text-token="mono-sm">10 Qs</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Form Content -->
+    <main class="flex-1 px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Editorial Intro -->
+      <section class="flex flex-col gap-gutter-xs">
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg-mobile">
+          Build Your Block
+        </h1>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Tailor a focused practice set by specialty, difficulty, and question format.
+        </p>
+      </section>
+
+      <!-- 1. Subjects (Multi-select) -->
+      <section aria-labelledby="subjects-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="subjects-heading" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Subjects</h2>
+          <button id="toggle-all-subjects" type="button" class="font-label text-label-sm text-light-primary dark:text-dark-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm px-gutter-xs py-gutter-xs" data-design-text-token="label-sm">
+            Select all
+          </button>
+        </div>
+
+        <div id="subjects-grid" class="flex flex-wrap gap-gutter-sm">
+          <button type="button" data-subject="Anatomy" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Anatomy</span>
+          </button>
+
+          <button type="button" data-subject="Physiology" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Physiology</span>
+          </button>
+
+          <button type="button" data-subject="Biochemistry" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Biochemistry</span>
+          </button>
+
+          <button type="button" data-subject="Pathology" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Pathology</span>
+          </button>
+
+          <button type="button" data-subject="Microbiology" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Microbiology</span>
+          </button>
+
+          <button type="button" data-subject="Pharmacology" aria-pressed="true" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary border border-light-primary dark:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">check</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Pharmacology</span>
+          </button>
+
+          <button type="button" data-subject="FMT" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">FMT</span>
+          </button>
+
+          <button type="button" data-subject="Community Medicine" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Community Medicine</span>
+          </button>
+
+          <button type="button" data-subject="General Medicine" aria-pressed="true" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary border border-light-primary dark:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-label-sm" aria-hidden="true">check</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">General Medicine</span>
+          </button>
+
+          <button type="button" data-subject="General Surgery" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">General Surgery</span>
+          </button>
+
+          <button type="button" data-subject="ObGy" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">ObGy</span>
+          </button>
+
+          <button type="button" data-subject="Paediatrics" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Paediatrics</span>
+          </button>
+
+          <button type="button" data-subject="ENT" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">ENT</span>
+          </button>
+
+          <button type="button" data-subject="Ophthalmology" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Ophthalmology</span>
+          </button>
+
+          <button type="button" data-subject="Orthopaedics" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Orthopaedics</span>
+          </button>
+
+          <button type="button" data-subject="Anaesthesiology" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Anaesthesiology</span>
+          </button>
+
+          <button type="button" data-subject="Radiology" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Radiology</span>
+          </button>
+
+          <button type="button" data-subject="Dermatology" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Dermatology</span>
+          </button>
+
+          <button type="button" data-subject="Psychiatry" aria-pressed="false" class="subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Psychiatry</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2. Difficulty (Single-select) -->
+      <section aria-labelledby="difficulty-heading" class="flex flex-col gap-gutter-md">
+        <h2 id="difficulty-heading" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Difficulty</h2>
+        <div id="difficulty-grid" class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" data-difficulty="Foundational" aria-pressed="false" class="difficulty-btn min-w-0 flex flex-col items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-sm text-center" data-design-text-token="label-sm">Foundational</span>
+          </button>
+
+          <button type="button" data-difficulty="NEET-PG Level" aria-pressed="true" class="difficulty-btn min-w-0 flex flex-col items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-md rounded-md bg-light-surface-variant dark:bg-dark-surface-variant border-2 border-light-primary dark:border-dark-primary text-light-primary dark:text-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-sm text-center" data-design-text-token="label-sm">NEET-PG Level</span>
+          </button>
+
+          <button type="button" data-difficulty="Challenge" aria-pressed="false" class="difficulty-btn min-w-0 flex flex-col items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-sm text-center" data-design-text-token="label-sm">Challenge</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 3. Question Type (Clinical / Theoretical / Mixed) -->
+      <section aria-labelledby="type-heading" class="flex flex-col gap-gutter-md">
+        <h2 id="type-heading" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Question Type</h2>
+        <div id="type-grid" class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" data-qtype="Clinical" aria-pressed="true" class="qtype-btn flex flex-col items-center justify-center gap-gutter-xs p-gutter-md rounded-md bg-light-surface-variant dark:bg-dark-surface-variant border-2 border-light-primary dark:border-dark-primary text-light-primary dark:text-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">stethoscope</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Clinical</span>
+          </button>
+
+          <button type="button" data-qtype="Theoretical" aria-pressed="false" class="qtype-btn flex flex-col items-center justify-center gap-gutter-xs p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">biotech</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Theoretical</span>
+          </button>
+
+          <button type="button" data-qtype="Mixed" aria-pressed="false" class="qtype-btn flex flex-col items-center justify-center gap-gutter-xs p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shuffle</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Mixed</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 4. Number of Questions (Slider 1 to 100) -->
+      <section aria-labelledby="count-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="count-heading" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Number of Questions</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">1 – 100</span>
+        </div>
+
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex items-baseline justify-center gap-gutter-sm">
+            <span id="question-count-display" class="font-display text-display-lg-mobile text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="display-lg-mobile">10</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Questions</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="question-count-slider" class="sr-only">Number of questions from 1 to 100</label>
+            <input id="question-count-slider" type="range" min="1" max="100" value="10" class="w-full h-2 rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high accent-light-primary dark:accent-dark-primary cursor-pointer">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">1</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">50</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">100</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Bottom Action Bar -->
+    <footer class="bg-light-surface dark:bg-dark-surface border-t border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-lg flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-center">
+        <span id="summary-line" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums text-center" data-design-text-token="mono-sm">
+          2 subjects · NEET-PG Level · Clinical · 10 Qs
+        </span>
+      </div>
+
+      <!-- COMPONENT: button-with-icon -->
+      <a id="generate-btn" href="../quiz-question/QuizQuestion.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-sm hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Start Quiz</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      let selectedSubjects = new Set(["Pharmacology", "General Medicine"]);
+      let selectedDifficulty = "NEET-PG Level";
+      let selectedType = "Clinical";
+      let questionCount = 10;
+
+      const subjectsGrid = document.getElementById("subjects-grid");
+      const toggleAllBtn = document.getElementById("toggle-all-subjects");
+      const difficultyGrid = document.getElementById("difficulty-grid");
+      const typeGrid = document.getElementById("type-grid");
+      const countSlider = document.getElementById("question-count-slider");
+      const countDisplay = document.getElementById("question-count-display");
+      const headerBadge = document.getElementById("header-count-badge");
+      const summaryLine = document.getElementById("summary-line");
+      const generateBtn = document.getElementById("generate-btn");
+
+      let bankQuestions = [];
+      try {
+        const raw = localStorage.getItem("medprep-custom-questions");
+        const parsed = raw ? JSON.parse(raw) : [];
+        if (Array.isArray(parsed)) bankQuestions = parsed;
+      } catch (e) {}
+
+      function updateSummary() {
+        const subjCount = selectedSubjects.size;
+        const subjLabel = subjCount === 1 ? "1 subject" : subjCount + " subjects";
+        if (bankQuestions.length === 0) {
+          headerBadge.textContent = "0 Qs";
+          countDisplay.textContent = String(questionCount);
+          summaryLine.textContent = "0 questions available · Add questions first";
+          generateBtn.setAttribute("aria-disabled", "true");
+          generateBtn.setAttribute("data-component-id", "button-disabled");
+          generateBtn.setAttribute("data-component-variant", "disabled");
+          generateBtn.className = "w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant pointer-events-none transition-colors duration-state-change ease-state-change";
+          return;
+        }
+        generateBtn.removeAttribute("aria-disabled");
+        generateBtn.setAttribute("data-component-id", "button-with-icon");
+        generateBtn.setAttribute("data-component-variant", "with-icon");
+        generateBtn.className = "w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-sm hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change";
+        headerBadge.textContent = questionCount + " Qs";
+        countDisplay.textContent = String(questionCount);
+        summaryLine.textContent = subjLabel + " · " + selectedDifficulty + " · " + selectedType + " · " + questionCount + " Qs";
+      }
+
+      function renderSubjects() {
+        const chips = subjectsGrid.querySelectorAll(".subject-chip");
+        chips.forEach((chip) => {
+          const name = chip.dataset.subject;
+          const active = selectedSubjects.has(name);
+          chip.setAttribute("aria-pressed", String(active));
+          if (active) {
+            chip.className = "subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary border border-light-primary dark:border-dark-primary transition-colors duration-state-change ease-state-change";
+            chip.innerHTML = '<span class="material-symbols-outlined text-label-sm" aria-hidden="true">check</span><span class="font-label text-label-lg" data-design-text-token="label-lg">' + name + '</span>';
+          } else {
+            chip.className = "subject-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change";
+            chip.innerHTML = '<span class="font-label text-label-lg" data-design-text-token="label-lg">' + name + '</span>';
+          }
+        });
+        toggleAllBtn.textContent = selectedSubjects.size === chips.length ? "Clear all" : "Select all";
+        updateSummary();
+      }
+
+      subjectsGrid.addEventListener("click", function (e) {
+        const chip = e.target.closest(".subject-chip");
+        if (!chip) return;
+        const name = chip.dataset.subject;
+        if (selectedSubjects.has(name)) {
+          if (selectedSubjects.size > 1) selectedSubjects.delete(name);
+        } else {
+          selectedSubjects.add(name);
+        }
+        renderSubjects();
+      });
+
+      toggleAllBtn.addEventListener("click", function () {
+        const chips = subjectsGrid.querySelectorAll(".subject-chip");
+        if (selectedSubjects.size === chips.length) {
+          selectedSubjects = new Set(["Pharmacology"]);
+        } else {
+          chips.forEach((c) => selectedSubjects.add(c.dataset.subject));
+        }
+        renderSubjects();
+      });
+
+      difficultyGrid.addEventListener("click", function (e) {
+        const btn = e.target.closest(".difficulty-btn");
+        if (!btn) return;
+        selectedDifficulty = btn.dataset.difficulty;
+        difficultyGrid.querySelectorAll(".difficulty-btn").forEach((b) => {
+          const active = b.dataset.difficulty === selectedDifficulty;
+          b.setAttribute("aria-pressed", String(active));
+          b.className = active
+            ? "difficulty-btn min-w-0 flex flex-col items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-md rounded-md bg-light-surface-variant dark:bg-dark-surface-variant border-2 border-light-primary dark:border-dark-primary text-light-primary dark:text-dark-primary transition-colors duration-state-change ease-state-change"
+            : "difficulty-btn min-w-0 flex flex-col items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change";
+        });
+        updateSummary();
+      });
+
+      typeGrid.addEventListener("click", function (e) {
+        const btn = e.target.closest(".qtype-btn");
+        if (!btn) return;
+        selectedType = btn.dataset.qtype;
+        typeGrid.querySelectorAll(".qtype-btn").forEach((b) => {
+          const active = b.dataset.qtype === selectedType;
+          b.setAttribute("aria-pressed", String(active));
+          b.className = active
+            ? "qtype-btn flex flex-col items-center justify-center gap-gutter-xs p-gutter-md rounded-md bg-light-surface-variant dark:bg-dark-surface-variant border-2 border-light-primary dark:border-dark-primary text-light-primary dark:text-dark-primary transition-colors duration-state-change ease-state-change"
+            : "qtype-btn flex flex-col items-center justify-center gap-gutter-xs p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change ease-state-change";
+        });
+        updateSummary();
+      });
+
+      countSlider.addEventListener("input", function () {
+        questionCount = Math.max(1, Math.min(100, Number(countSlider.value) || 1));
+        updateSummary();
+      });
+
+      generateBtn.addEventListener("click", function () {
+        try {
+          localStorage.setItem("medprep-quiz-config", JSON.stringify({
+            subjects: Array.from(selectedSubjects),
+            difficulty: selectedDifficulty,
+            qtype: selectedType,
+            count: questionCount
+          }));
+          localStorage.setItem("medprep-current-idx", "0");
+          localStorage.setItem("medprep-session-results", "[]");
+        } catch (e) {}
+      });
+
+      updateSummary();
+    })();
+  </script>
+
+
+</body></html>
