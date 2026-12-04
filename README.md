@@ -1,7 +1,7 @@
 <div align="center">
   <img src="app/src/main/res/drawable/catapult_app_icon_1796306516880.jpg" width="110" height="110" alt="Catapult App Icon" style="border-radius: 22px;" />
 
-  <h1>Catapult</h1>
+  <h1>Catapult v1.0.1</h1>
   <p><strong>Your offline-first, custom NEET-PG Question Bank &amp; timed quiz companion for Android.</strong></p>
 
   <p>
@@ -30,7 +30,7 @@
 ### 1. Create Your Question Bank
 Tap **Add Custom Question** on the Home screen to author a question:
 1. Pick a **Subject** (from 19 NEET-PG specialties), **Difficulty** (`Foundational`, `NEET-PG Level`, `Challenge`), and **Question Type** (`Clinical`, `Theoretical`, `Mixed`).
-2. Enter your **Question Stem** using the formatting toolbar (**Bold**, *Italic*, bulleted/numbered lists) and optionally attach a `.jpg` or `.png` image.
+2. Enter your **Question Stem** using the formatting toolbar (**Bold**, *Italic*, bulleted/numbered lists) and optionally attach a `.webp`, `.jpg` or `.png` image.
 3. Fill in all **4 Answer Options** (`A`–`D`) and select the correct answer.
 4. Add an **Answer Explanation** (with an optional explanation image) so you can review why the right option works and the others don't.
 5. Tap **Add Next Question** to keep authoring, or **Save & Return Home**.
@@ -73,7 +73,7 @@ Tap the **Settings** icon in the top-right corner of the Home screen to:
 
 ### Option 1: Install the APK (Recommended for Users)
 1. Go to the [**Releases**](../../releases) page of this repository.
-2. Download the latest `app-release.apk` file on your Android device (Android 7.0 / API 24 or higher).
+2. Download the latest `Catapult-v1.0.1.apk` file on your Android device (Android 7.0 / API 24 or higher).
 3. Open the downloaded `.apk` and allow installation from your browser/file manager if prompted.
 
 ### Option 2: Build from Source (Developers)
